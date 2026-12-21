@@ -12,7 +12,7 @@ diff --git a/CMakeLists.txt b/CMakeLists.txt
 index 40ce38e..e5400f0 100644
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -30,16 +30,22 @@ turn_off(ENABLE_LIBFUZZER)
+@@ -41,16 +41,22 @@ turn_off(ENABLE_LIBFUZZER)
  turn_off(ENABLE_LINTING)
  
  # Build the core library as static
