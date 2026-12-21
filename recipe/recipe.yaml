@@ -31,7 +31,13 @@ build:
         - ${{ PYTHON }} -m pip install . -vv -C"cmake.define.H3PY_USE_INSTALLED_H3"="ON"
         - if errorlevel 1 exit 1
       else:
-        - ${{ PYTHON }} -m pip install . -vv -C"cmake.define.H3PY_USE_INSTALLED_H3"="ON"
+        # CMP0190=NEW lets FindPython query the cross-interpreter when
+        # cross-compiling
+        - if: build_platform != target_platform
+          then:
+            - ${{ PYTHON }} -m pip install . -vv -C"cmake.define.H3PY_USE_INSTALLED_H3"="ON" -C"cmake.define.CMAKE_POLICY_DEFAULT_CMP0190"="NEW"
+          else:
+            - ${{ PYTHON }} -m pip install . -vv -C"cmake.define.H3PY_USE_INSTALLED_H3"="ON"
 
 
 requirements:
