@@ -9,7 +9,7 @@ version = "2026.12.21"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/h3-py-feedstock"
 authors = ["@conda-forge/h3-py"]
 channels = ["conda-forge"]
-platforms = ["linux-64", "linux-aarch64", "linux-ppc64le", "osx-64", "win-64"]
+platforms = ["linux-64", "linux-aarch64", "linux-ppc64le", "osx-64", "osx-arm64", "win-64"]
 requires-pixi = ">=0.59.0"
 
 [tasks.build-locally]
@@ -92,6 +92,15 @@ description = "Debug h3-py-feedstock with variant linux_64_python3.15.____cp315 
 [feature.build.tasks."inspect-linux_64_python3.15.____cp315"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_python3.15.____cp315.yaml"
 description = "List contents of h3-py-feedstock packages built for variant linux_64_python3.15.____cp315"
+[feature.build.tasks."build-linux_64_python3.15.____cp315t"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_python3.15.____cp315t.yaml --target-platform linux-64"
+description = "Build h3-py-feedstock with variant linux_64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_python3.15.____cp315t"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_python3.15.____cp315t.yaml --target-platform linux-64"
+description = "Debug h3-py-feedstock with variant linux_64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_python3.15.____cp315t"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_python3.15.____cp315t.yaml"
+description = "List contents of h3-py-feedstock packages built for variant linux_64_python3.15.____cp315t"
 [feature.build.tasks."build-linux_aarch64_python3.11.____cpython"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_python3.11.____cpython.yaml --target-platform linux-aarch64"
 description = "Build h3-py-feedstock with variant linux_aarch64_python3.11.____cpython directly (without setup scripts)"
@@ -146,6 +155,15 @@ description = "Debug h3-py-feedstock with variant linux_aarch64_python3.15.____c
 [feature.build.tasks."inspect-linux_aarch64_python3.15.____cp315"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_python3.15.____cp315.yaml"
 description = "List contents of h3-py-feedstock packages built for variant linux_aarch64_python3.15.____cp315"
+[feature.build.tasks."build-linux_aarch64_python3.15.____cp315t"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_python3.15.____cp315t.yaml --target-platform linux-aarch64"
+description = "Build h3-py-feedstock with variant linux_aarch64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_python3.15.____cp315t"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_python3.15.____cp315t.yaml --target-platform linux-aarch64"
+description = "Debug h3-py-feedstock with variant linux_aarch64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_python3.15.____cp315t"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_python3.15.____cp315t.yaml"
+description = "List contents of h3-py-feedstock packages built for variant linux_aarch64_python3.15.____cp315t"
 [feature.build.tasks."build-linux_ppc64le_python3.11.____cpython"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_ppc64le_python3.11.____cpython.yaml --target-platform linux-ppc64le"
 description = "Build h3-py-feedstock with variant linux_ppc64le_python3.11.____cpython directly (without setup scripts)"
@@ -200,6 +218,15 @@ description = "Debug h3-py-feedstock with variant linux_ppc64le_python3.15.____c
 [feature.build.tasks."inspect-linux_ppc64le_python3.15.____cp315"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_ppc64le_python3.15.____cp315.yaml"
 description = "List contents of h3-py-feedstock packages built for variant linux_ppc64le_python3.15.____cp315"
+[feature.build.tasks."build-linux_ppc64le_python3.15.____cp315t"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_ppc64le_python3.15.____cp315t.yaml --target-platform linux-ppc64le"
+description = "Build h3-py-feedstock with variant linux_ppc64le_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."debug-linux_ppc64le_python3.15.____cp315t"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_ppc64le_python3.15.____cp315t.yaml --target-platform linux-ppc64le"
+description = "Debug h3-py-feedstock with variant linux_ppc64le_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_ppc64le_python3.15.____cp315t"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_ppc64le_python3.15.____cp315t.yaml"
+description = "List contents of h3-py-feedstock packages built for variant linux_ppc64le_python3.15.____cp315t"
 [feature.build.tasks."build-osx_64_python3.11.____cpython"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_python3.11.____cpython.yaml --target-platform osx-64"
 description = "Build h3-py-feedstock with variant osx_64_python3.11.____cpython directly (without setup scripts)"
@@ -254,6 +281,15 @@ description = "Debug h3-py-feedstock with variant osx_64_python3.15.____cp315 di
 [feature.build.tasks."inspect-osx_64_python3.15.____cp315"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_python3.15.____cp315.yaml"
 description = "List contents of h3-py-feedstock packages built for variant osx_64_python3.15.____cp315"
+[feature.build.tasks."build-osx_64_python3.15.____cp315t"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_python3.15.____cp315t.yaml --target-platform osx-64"
+description = "Build h3-py-feedstock with variant osx_64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_python3.15.____cp315t"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_python3.15.____cp315t.yaml --target-platform osx-64"
+description = "Debug h3-py-feedstock with variant osx_64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_python3.15.____cp315t"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_python3.15.____cp315t.yaml"
+description = "List contents of h3-py-feedstock packages built for variant osx_64_python3.15.____cp315t"
 [feature.build.tasks."build-osx_arm64_python3.11.____cpython"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_python3.11.____cpython.yaml --target-platform osx-arm64"
 description = "Build h3-py-feedstock with variant osx_arm64_python3.11.____cpython directly (without setup scripts)"
@@ -308,6 +344,15 @@ description = "Debug h3-py-feedstock with variant osx_arm64_python3.15.____cp315
 [feature.build.tasks."inspect-osx_arm64_python3.15.____cp315"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_python3.15.____cp315.yaml"
 description = "List contents of h3-py-feedstock packages built for variant osx_arm64_python3.15.____cp315"
+[feature.build.tasks."build-osx_arm64_python3.15.____cp315t"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_python3.15.____cp315t.yaml --target-platform osx-arm64"
+description = "Build h3-py-feedstock with variant osx_arm64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_python3.15.____cp315t"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_python3.15.____cp315t.yaml --target-platform osx-arm64"
+description = "Debug h3-py-feedstock with variant osx_arm64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_python3.15.____cp315t"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_python3.15.____cp315t.yaml"
+description = "List contents of h3-py-feedstock packages built for variant osx_arm64_python3.15.____cp315t"
 [feature.build.tasks."build-win_64_python3.11.____cpython"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_python3.11.____cpython.yaml --target-platform win-64"
 description = "Build h3-py-feedstock with variant win_64_python3.11.____cpython directly (without setup scripts)"
@@ -362,6 +407,15 @@ description = "Debug h3-py-feedstock with variant win_64_python3.15.____cp315 di
 [feature.build.tasks."inspect-win_64_python3.15.____cp315"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_python3.15.____cp315.yaml"
 description = "List contents of h3-py-feedstock packages built for variant win_64_python3.15.____cp315"
+[feature.build.tasks."build-win_64_python3.15.____cp315t"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_python3.15.____cp315t.yaml --target-platform win-64"
+description = "Build h3-py-feedstock with variant win_64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_python3.15.____cp315t"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_python3.15.____cp315t.yaml --target-platform win-64"
+description = "Debug h3-py-feedstock with variant win_64_python3.15.____cp315t directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_python3.15.____cp315t"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_python3.15.____cp315t.yaml"
+description = "List contents of h3-py-feedstock packages built for variant win_64_python3.15.____cp315t"
 
 [environments]
 build = ["build"]
