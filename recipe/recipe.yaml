@@ -18,7 +18,7 @@ source:
     - 0002-allow-usage-of-pre-installed-h3.patch
 
 build:
-  number: 1
+  number: 3
   script:
     - if: win
       then:
@@ -75,13 +75,13 @@ tests:
       files:
         - if: win
           then:
-            - Lib/site-packages/h3/_cy/cells.*.pyd
-            - Lib/site-packages/h3/_cy/edges.*.pyd
-            - Lib/site-packages/h3/_cy/error_system.*.pyd
-            - Lib/site-packages/h3/_cy/latlng.*.pyd
-            - Lib/site-packages/h3/_cy/to_multipoly.*.pyd
-            - Lib/site-packages/h3/_cy/util.*.pyd
-            - Lib/site-packages/h3/_cy/vertex.*.pyd
+            - "**/site-packages/h3/_cy/cells.*.pyd"
+            - "**/site-packages/h3/_cy/edges.*.pyd"
+            - "**/site-packages/h3/_cy/error_system.*.pyd"
+            - "**/site-packages/h3/_cy/latlng.*.pyd"
+            - "**/site-packages/h3/_cy/to_multipoly.*.pyd"
+            - "**/site-packages/h3/_cy/util.*.pyd"
+            - "**/site-packages/h3/_cy/vertex.*.pyd"
           else:
             - lib/python*/site-packages/h3/_cy/cells.*.so
             - lib/python*/site-packages/h3/_cy/edges.*.so
