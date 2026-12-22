@@ -1,5 +1,5 @@
 bot:
-  automerge: version
+  automerge: true
   check_solvable: true
   inspection: update
 build_platform:
